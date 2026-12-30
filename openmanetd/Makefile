@@ -6,8 +6,8 @@ PKG_VERSION:=main
 PKG_RELEASE:=22
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://github.com/OpenMANET/openmanetd.git
-PKG_SOURCE_VERSION:=main
+PKG_SOURCE_URL:=https://github.com/ryanland81-commits/openmanetd.git
+PKG_SOURCE_VERSION:=83a4daa2c04360869537246652dd1fc313646b5f
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_SOURCE_VERSION)-r$(PKG_RELEASE).tar.zst
 PKG_MIRROR_HASH:=skip
 
